@@ -3,6 +3,7 @@ import round.RoundHole;
 import round.RoundPeg;
 import square.SquarePeg;
 
+// 서로 인터페이스가 맞지 않는 객체를, 양쪽 코드를 고치지 않고 함께 쓰기 위해서
 public class Demo {
     public static void main(String[] args) {
         // Round fits round, no surprise.
